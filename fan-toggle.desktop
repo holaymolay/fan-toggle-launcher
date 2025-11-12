@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Fan Toggle
+Comment=Toggle the fan smart plug via the kasa CLI
+Exec=/home/holaymolay/.local/bin/fan-button.sh
+Icon=fan
+Terminal=false
+StartupNotify=false
+Categories=Utility;
